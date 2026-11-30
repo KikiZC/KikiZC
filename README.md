@@ -1,58 +1,54 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="KikiZC: C# / .NET developer, Matrix, building with AI held to engineering standards" width="100%">
+  <img src="assets/banner.svg" alt="KikiZC: C# / .NET developer, Matrix, games and tools, building with AI held to engineering standards" width="100%">
 </p>
 
-<p align="center">
-  <img src="assets/stats.svg" alt="54k lines of C# in Nexum, 900+ tests across Nexum and MatrixSDK, 27 tagged releases, 3 platforms" width="100%">
-</p>
+Student of cybernetics and robotics in the Czech Republic. I build software end to end: a Matrix client and
+its SDK, a desktop-automation tool for AI agents, a Minecraft minigame. Mostly C# / .NET, with Rust and Java
+where the job calls for them. Everything below is on my [self-hosted Forgejo](https://git.action-games.cz/kikizc).
 
-## Nexum
+`C#` · `.NET 10` · `Avalonia` · `ASP.NET Core` · `Rust` · `Java` · `Python` · `Linux` · `Matrix`
 
-A native [Matrix](https://matrix.org) client for Linux, Windows and Android.
-End-to-end encryption, spaces, threads, voice calls, a tiled window layout, theme bundles and a versioned plugin API.
-
-`C#` · `.NET 10` · `Avalonia` · `AGPL-3.0` · [Repository](https://git.action-games.cz/kikizc/MatrixClient)
-
-<p align="center">
-  <img src="assets/nexum-default.png" alt="Nexum main window with channels, chat and member list" width="100%">
-</p>
-
-<details>
-<summary>Appearance bundles</summary>
-<br>
-
-| Catppuccin | Tokyo Night | Matrix |
-|---|---|---|
-| <img src="assets/nexum-catppuccin.png" alt="Nexum with the Catppuccin bundle"> | <img src="assets/nexum-tokyonight.png" alt="Nexum with the Tokyo Night bundle"> | <img src="assets/nexum-matrix.png" alt="Nexum with the Matrix bundle"> |
-
-Screenshots use demo accounts, no real chats.
-
-</details>
-
-## Also
+## Projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://git.action-games.cz/kikizc/MatrixSDK">MatrixSDK</a></b><br>
-      Matrix for C# / .NET, written from scratch. Olm/Megolm E2EE, cross-signing, secure backup, SAS verification. Nexum runs on it.
+    <td width="33%" valign="top">
+      <b><a href="https://git.action-games.cz/kikizc/MatrixClient">Nexum</a></b><br>
+      A native Matrix client for Linux, Windows and Android: E2EE, voice calls, tiled layout, theme bundles and a plugin API.<br>
+      <sub><code>C#</code> · <code>Avalonia</code></sub>
     </td>
-    <td width="50%" valign="top">
-      <b><a href="https://git.action-games.cz/kikizc/NexumPlugins">NexumPlugins</a></b><br>
-      The plugin catalog for Nexum, built on its versioned plugin API.
+    <td width="33%" valign="top">
+      <b><a href="https://git.action-games.cz/kikizc/Trodypostor">Trodypostor</a></b><br>
+      A social-deduction minigame (think Among Us) as a Minecraft plugin, played on a friend's server.<br>
+      <sub><code>Java 21</code> · <code>Paper API</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <b><a href="https://git.action-games.cz/kikizc/Coseat">Coseat</a></b><br>
+      A second cursor and keyboard for an AI agent on your own desktop, with its own focus, permissions, kill switch and audit log.<br>
+      <sub><code>Rust</code> · <code>Wayland</code> · <code>MCP</code></sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://git.action-games.cz/kikizc/Coseat">Coseat</a></b><br>
-      A second cursor and keyboard for an AI agent on your own desktop, with its own focus, permissions, kill switch and audit log. Rust, a patched Wayland compositor, an MCP server and an Avalonia GUI.
+    <td width="33%" valign="top">
+      <b><a href="https://git.action-games.cz/kikizc/MatrixSDK">MatrixSDK</a></b><br>
+      Matrix for C# / .NET, written from scratch: Olm/Megolm E2EE, cross-signing, secure backup, SAS verification.<br>
+      <sub><code>C#</code> · <code>.NET</code></sub>
     </td>
-    <td width="50%" valign="top">
-      <b><a href="https://git.action-games.cz/kikizc/Trodypostor">Trodypostor</a></b><br>
-      A social-deduction minigame as a Minecraft plugin (Paper API, Java 21), built for a friend's server.
+    <td width="33%" valign="top">
+      <b><a href="https://git.action-games.cz/kikizc/NexumPlugins">NexumPlugins</a></b><br>
+      The plugin catalog for Nexum, built on its versioned plugin API.<br>
+      <sub><code>C#</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>Earlier work</b><br>
+      <a href="https://github.com/WeeeBuch/CtrlPay">CtrlPay</a>, a payment management system built in a team, and
+      <a href="https://github.com/KikiZC/AND-the-game">AND-the-game</a>, a logic-gate sandbox game.<br>
+      <sub><code>C#</code> · <code>Python</code></sub>
     </td>
   </tr>
 </table>
+
+**Try Nexum:** [Linux and Windows builds](https://git.action-games.cz/kikizc/MatrixClient/releases) (tar.gz, MSI installer, zip), signed checksums included.
 
 ## How I work with AI
 
@@ -62,22 +58,44 @@ I write the specs and make the design calls; AI agents write and review code und
   <img src="assets/process.svg" alt="Design first, tests, I read what ships, real releases" width="100%">
 </p>
 
-The commit history is public, AI co-author trailers included. [Coseat](https://git.action-games.cz/kikizc/Coseat) states the split in its README: the idea, requirements and testing are mine, the design documents and code are written by Claude.
+[Coseat](https://git.action-games.cz/kikizc/Coseat) and [Trodypostor](https://git.action-games.cz/kikizc/Trodypostor) state the split in their READMEs: the idea, requirements and testing are mine, the code is written by Claude.
+
+## A closer look
 
 <details>
-<summary>Two bugs I fixed in the SDK</summary>
+<summary>Nexum</summary>
 <br>
 
-- [Forged room keys](https://git.action-games.cz/kikizc/MatrixSDK/commit/ce6b7d6): any sender could push a plaintext `m.room_key` and plant or overwrite an inbound Megolm session for any room. Room keys are now accepted only from Olm-decrypted payloads, with a regression test.
-- [Audit batch](https://git.action-games.cz/kikizc/MatrixSDK/commit/6aaaad0): the SAS shared secret was being logged at debug level, concurrent sends could reuse a Megolm ratchet index (which other clients treat as a replay), and a POST retried after a 5xx could duplicate a side effect.
+<p align="center">
+  <img src="assets/stats.svg" alt="54k lines of C# in Nexum, 900+ tests across Nexum and MatrixSDK, 27 tagged releases, 3 platforms" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/nexum-default.png" alt="Nexum main window with channels, chat and member list" width="100%">
+</p>
+
+| Catppuccin | Tokyo Night | Matrix |
+|---|---|---|
+| <img src="assets/nexum-catppuccin.png" alt="Nexum with the Catppuccin bundle"> | <img src="assets/nexum-tokyonight.png" alt="Nexum with the Tokyo Night bundle"> | <img src="assets/nexum-matrix.png" alt="Nexum with the Matrix bundle"> |
+
+Screenshots use demo accounts, no real chats.
 
 </details>
 
-Earlier work: [CtrlPay](https://github.com/WeeeBuch/CtrlPay), a payment management system built in a team (C#, Avalonia), and [AND-the-game](https://github.com/KikiZC/AND-the-game), a logic-gate sandbox game (Python, Pygame). The source for everything above lives on my [self-hosted Forgejo](https://git.action-games.cz/kikizc), together with the [portfolio site](https://kikizc.action-games.cz).
-
----
+<details>
+<summary>Trodypostor: how a match plays</summary>
+<br>
 
 <p align="center">
-  Student of cybernetics and robotics, Czech Republic<br>
-  <a href="https://kikizc.action-games.cz">kikizc.action-games.cz</a> · <a href="https://git.action-games.cz/kikizc">Forgejo</a> · <a href="mailto:kikizc@action-games.cz">kikizc@action-games.cz</a> · <a href="https://matrix.to/#/@kikizc:action-games.cz">@kikizc:action-games.cz</a>
+  <img src="assets/trodypostor-flow.svg" alt="A match: lobby, tasks that build a bridge, sabotage by the Traitor, meetings with a vote" width="100%">
 </p>
+
+One player is secretly the Traitor, everyone else builds a bridge by completing tasks, and the group votes players out in meetings. One command starts a match that runs to the end on its own. The map is configured in game, and the plugin was iterated on through live playtests with real players.
+
+</details>
+
+## Contact
+
+- Email: [kikizc@action-games.cz](mailto:kikizc@action-games.cz)
+- Matrix: [@kikizc:action-games.cz](https://matrix.to/#/@kikizc:action-games.cz)
+- Portfolio: [kikizc.action-games.cz](https://kikizc.action-games.cz)
